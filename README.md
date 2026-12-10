@@ -343,3 +343,9 @@ you take over; it hands control back 4 seconds after you stop.
 The most rewarding place to poke is the `VELOCITY_FS` shader in section 9 — it's the
 whole behaviour of the flock in about 100 lines of GLSL. The flow-field block and the
 roost leash are the two that change the character of the murmuration most.
+
+---
+
+## Licence
+
+[MIT](LICENSE)
